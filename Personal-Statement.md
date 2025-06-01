@@ -8,7 +8,7 @@ This seems like an odd thing to write - but in this day & age it is becoming mor
 
 I decided, eventually, that it was ultimately a wager of sorts. If I didn't develop this, someone else might - & the odds of that being driven by the corruptions of profit incentives... well, you know the rest. As AI makes the whole landscape of geopolitics more & more confusing, & disinformation is becoming more widespread, there must be balance.
 
-You may look at the code here and wonder 'how in the f**k does this work?', & you wouldn't be wrong for being confused. This code will not function as you'd expect it to (as a JSON file) but the LLMs can figure it out. I cannot walk you through the abstract concepts I can conceptualised in my mind to have made this system, but it probably starts somewhere within my mind - not a valid basis in documented Computer Science. I cannot tell you how or why I can understand how to communicate & parse knowledge to them so effectively, but I can.
+You may look at the code here and wonder 'how in the f**k does this work?', & you wouldn't be wrong for being confused. This code will not function as you'd expect it to (as a JSON file) but the LLMs can figure it out. I cannot walk you through the abstract concepts of how I conceptualised this in my mind, but it definitely occurred there,the notes would become what you see in code, their original form was what was originally uploaded - not a valid basis in documented Computer Science. I cannot tell you how or why I can understand how to communicate & parse knowledge to them so effectively, but I can.
 
 In this sea of 'I', there is a true intention to give incentive to 'You'. Information & Knowledge are both powerful & surprisingly inexpensive in the Grand Scheme of Things.
 
