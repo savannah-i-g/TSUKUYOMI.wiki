@@ -13,3 +13,5 @@ You may look at the code here and wonder 'how in the f**k does this work?', & yo
 In this sea of 'I', there is a true intention to give incentive to 'You'. Information & Knowledge are both powerful & surprisingly inexpensive in the Grand Scheme of Things.
 
 I'll leave this on the Wiki & it's the first entry. My licence covers liability on my side, but I must express that my intention is for Good. I am simultaneously aware, just like any AI developer is, that this can be misused - but in any hypothetical situation where this might occur I will always refer to the part where "If I don't make this, somebody else will".
+
+Note: I wrote this on Mobile so had to correct this multiple times, revisions look sloppy.
