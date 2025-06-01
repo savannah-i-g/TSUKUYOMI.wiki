@@ -1,4 +1,4 @@
-I thought it would be wise to introduce myself into this, I've released this on the MIT licence & intend to stick to my approach to these matters. 
+I thought it would be wise to introduce myself into this, I've released this on the MIT licence & intend to stick to this indefinitely.
 
 I am not wealthy, nor influential, & I must not allow any of those factors to influence the release of tools like this. Everything I know and have learned is the result of my own research over decades (even with my relatively somewhat young age).
 
