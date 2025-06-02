@@ -1,6 +1,6 @@
 ## Overview
 
-This Page will outline the internal logic, and subsequently, the basis as to which the TSUKUYOMI Framework functions.
+This Page will outline the internal logic, and subsequently, the basis as to how the TSUKUYOMI Framework functions.
 
 ***
 
