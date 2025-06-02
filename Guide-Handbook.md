@@ -6,12 +6,12 @@ This Page will outline the internal logic, and subsequently, the basis as to how
 
 ## Abstract
 
-TSUKUYOMI is a Modular Intelligence Framework, written from the ground up using a language I will refer to as 'Pseudo-JSON'. Generally speaking, this language & the formatting it adopts will resemble JSON.
+TSUKUYOMI is a Modular Intelligence Framework, written from the ground up using a language I will refer to as 'Pseudo-JSON'. Generally speaking, this language & the formatting it adopts will resemble JSON. Ontop of this real-world layer/foundation, this is integrated further with 'Natural Language', 'Weighting' & 'Execution Chains', ontop of all of this are layers of focus, chainable to more or less cover the entirety of whatever Intelligence Product is required.
 
 ### What is JSON?
 
-"JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language Standard ECMA-262 3rd Edition - December 1999. JSON is a text format that is completely language independent but uses conventions that are familiar to programmers of the C-family of languages, including C, C++, C#, Java, JavaScript, Perl, Python, and many others. These properties make JSON an ideal data-interchange language."
-(json.org)
+> "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language Standard ECMA-262 3rd Edition - December 1999. JSON is a text format that is completely language independent but uses conventions that are familiar to programmers of the C-family of languages, including C, C++, C#, Java, JavaScript, Perl, Python, and many others. These properties make JSON an ideal data-interchange language."
+> (json.org)
 
 JSON inherits a set of features, by default, that would make this incredibly easy for an LLM to 'parse' or analyse. This is clear, if you upload a standard JSON file the majority of LLMs will utilise a tool to analyse this, and if the file contained nonsensical or abstract content it would become 'confused'. With this custom format, this does not happen. The following example, taken from the key.activationkey file (in /main), begins the process of instructing the LLM on how to interpret this:
 
