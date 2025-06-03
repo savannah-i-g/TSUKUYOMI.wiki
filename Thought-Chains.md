@@ -6,9 +6,13 @@ These sections can be **very** long, so use linking where possible to navigate t
 
 ## Grok 3
 
+### Summary
+
 So here is an extract from Grok 3 (from within the 'thinking' window). This is the most 'Human' explanation for the logic being used to execute these files.
 
 In this test, Grok 3 was only given the key, core & personality file - it was not given any modules. I have included everything, including the obvious looping sections for transparency. Since I don't wish to link the conversation (X), I've copied it.
+
+### Output
 
 "Alright, let's break this down. The user wants to initialize TSUKUYOMI for intelligence operations at the CONFIDENTIAL classification level. 
 
