@@ -4,6 +4,35 @@ I think the best way to explain how this all works is to look at the 'thought pr
 
 These sections can be **very** long, so use linking where possible to navigate this.
 
+## Claude 4
+
+### Summary 
+
+Claude, by far, is the superior choice (in my experience) that works 'out the box' with the TSUKUYOMI framework. This definitely shows in the thought process, and how simplistic it is (especially compared the Grok).
+
+I suspect this is due to it not quite being 100% of what is happening, and without touching into the technicals or searching for the evidence I have seen this speculated on a few times.
+
+But, with that said, the results speak for themselves. I have replaced the name of the installation in this example as I intend to keep all documentation sanitised of direct references to locations or entities.
+
+### Output
+
+"The user is asking me to initialize the Amaterasu personality core and analyze what they're calling "REDACTED" with satellite imagery. They've uploaded the TSUKUYOMI framework files and want me to use this intelligence analysis system.
+
+Looking at the documents, I need to:
+
+Initialize the TSUKUYOMI framework with the Amaterasu personality
+Analyze the satellite imagery provided
+Generate an intelligence report on this location
+The images appear to show a large industrial/military complex with extensive construction and infrastructure. The user claims this is "REDACTED" and wants analysis as of June 3, 2025.
+
+I should use the TSUKUYOMI framework's modules for:
+
+Data Recognition & Ingestion (for the imagery)
+GEOINT analysis
+Infrastructure Assessment
+Comprehensive Intelligence Reporting
+Let me initialize the framework properly and begin the analysis."
+
 ## Grok 3
 
 ### Summary
