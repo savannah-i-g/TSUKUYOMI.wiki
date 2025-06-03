@@ -8,7 +8,9 @@ These sections can be **very** long, so use linking where possible to navigate t
 
 ### Summary 
 
-Claude, by far, is the superior choice (in my experience) that works 'out the box' with the TSUKUYOMI framework. This definitely shows in the thought process, and how simplistic it is (especially compared the Grok).
+Claude is, by far, the superior choice (in my experience) in regards to the large LLMs. Claude works 'out of the box' with the TSUKUYOMI framework, it was designed within that environment.
+
+This definitely shows in the thought process, and how simplistic it is (especially compared to Grok).
 
 I suspect this is due to it not quite being 100% of what is happening, and without touching into the technicals or searching for the evidence I have seen this speculated on a few times.
 
