@@ -1,3 +1,11 @@
+# Thought Chains
+
+I think the best way to explain how this all works is to look at the 'thought process' dialogue that is available on most consumer LLM models. This page will catalogue those I have found, and other examples that users can submit. This helps in how future development is handled, and where it may struggle.
+
+These sections can be **very** long, so use linking where possible to navigate this.
+
+## Grok 3
+
 So here is an extract from Grok 3 (from within the 'thinking' window). This is the most 'Human' explanation for the logic being used to execute these files.
 
 In this test, Grok 3 was only given the key, core & personality file - it was not given any modules. I have included everything, including the obvious looping sections for transparency. Since I don't wish to link the conversation (X), I've copied it.
