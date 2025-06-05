@@ -1,4 +1,4 @@
-# Example 1
+## Example 1 (Claude 4 Sonnet)
 
 [Artifact Link](https://claude.ai/public/artifacts/03675452-051d-4543-be45-8ee6c2d431b9)
 
